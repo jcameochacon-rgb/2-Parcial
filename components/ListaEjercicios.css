@@ -1,0 +1,11 @@
+.lista {
+  background: #1c1c1c;
+  padding: 20px;
+  border-radius: 15px;
+  width: 350px;
+}
+
+.lista h3 {
+  color: white;
+  margin-bottom: 15px;
+}
